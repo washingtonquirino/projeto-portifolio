@@ -35,6 +35,9 @@ header{
   display: flex;
   justify-content: flex-end;
   align-content: center;
+  position: sticky;/*colando o menu no topo junto com top:0;*/
+  top: 0;
+  z-index: 1;/*camadas de nivel. faz com que os itens fiquem acima ou abixo de algo.*/
 }
 
 nav#menu ul {
